@@ -22,7 +22,7 @@
 
 ### 📊 Connect with Me
 - **LinkedIn:** [Fadli Santoso](https://www.linkedin.com/in/fadli-santoso-70956066/)
-- **Email:** fadli.santoso@gmail.com
+- **Email:** fadlisantoso@gmail.com
 ```
 
 ---
